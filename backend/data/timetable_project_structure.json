@@ -1,0 +1,21 @@
+{
+  "time_structure": {
+    "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "periods": [
+      {"id": "P1", "name": "Period 1", "start_time": "09:00", "end_time": "10:15", "duration": 75},
+      {"id": "P2", "name": "Period 2", "start_time": "10:15", "end_time": "11:15", "duration": 60},
+      {"id": "P3", "name": "Period 3", "start_time": "11:15", "end_time": "12:15", "duration": 60},
+      {"id": "LUNCH", "name": "Lunch Break", "start_time": "12:15", "end_time": "13:00", "duration": 45},
+      {"id": "P4", "name": "Period 4", "start_time": "13:00", "end_time": "14:00", "duration": 60},
+      {"id": "P5", "name": "Period 5", "start_time": "14:00", "end_time": "15:00", "duration": 60},
+      {"id": "P6", "name": "Period 6", "start_time": "15:00", "end_time": "16:00", "duration": 60}
+    ],
+    "working_periods": ["P1", "P2", "P3", "P4", "P5", "P6"]
+  },
+  "rooms": {
+    "regular": ["F01","F02","F03","F04","F05","F06","F08","F11","F12","S01","S02","S03","S04","S05","S06","S08","S09","S11","S13","S14","G01","G02","G05","G06","G07","G08","G11","G12","G13","G14"],
+    "lab": ["Computer Lab 1","Computer Lab 2","Electronics Lab","Mechanical Lab","EEE Lab","Physics Lab","Chemistry Lab"],
+    "special": ["Library","Sports Complex","Auditorium","Seminar Hall"]
+  },
+  "notes": "Structure file: backend expects time_structure.days, time_structure.periods, and time_structure.working_periods."
+}

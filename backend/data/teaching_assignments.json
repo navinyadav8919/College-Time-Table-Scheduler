@@ -1,0 +1,86 @@
+{
+  "CSE-CSE-A-4-1": [
+    {"subjectCode":"CV&R","faculty":"Dr. A. Rao","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"FullStack","faculty":"Ms. S. Patel","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"NP","faculty":"Mr. R. Kumar","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"RTOS","faculty":"Mr. V. Sharma","hours_per_week":2,"type":"THEORY"},
+    {"subjectCode":"CSE-LAB","faculty":"Ms. L. Iyer","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ],
+
+  "CSE-CSE-B-4-1": [
+    {"subjectCode":"CV&R","faculty":"Dr. A. Rao","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"FullStack","faculty":"Ms. P. Sharma","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"NP","faculty":"Mr. R. Kumar","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"CSE-LAB","faculty":"Ms. L. Iyer","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ],
+
+  "CSE-CSE-C-4-1": [
+    {"subjectCode":"CV&R","faculty":"Dr. A. Rao","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"RTOS","faculty":"Mr. V. Sharma","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"FullStack","faculty":"Ms. S. Patel","hours_per_week":4,"type":"THEORY"}
+  ],
+
+  "CSE-CSE-D-4-1": [
+    {"subjectCode":"CV&R","faculty":"Dr. A. Rao","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"NP","faculty":"Mr. R. Kumar","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"FullStack","faculty":"Ms. P. Sharma","hours_per_week":4,"type":"THEORY"}
+  ],
+
+  "AIML-AIML-A-4-1": [
+    {"subjectCode":"BCT","faculty":"Dr. K. Singh","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"FullStack","faculty":"Ms. S. Patel","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"AIML-LAB","faculty":"Ms. N. Rao","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ],
+
+  "AIML-AIML-B-4-1": [
+    {"subjectCode":"BCT","faculty":"Dr. K. Singh","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"NP","faculty":"Mr. R. Kumar","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"AIML-LAB","faculty":"Ms. N. Rao","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ],
+
+  "AIML-AIML-C-4-1": [
+    {"subjectCode":"BCT","faculty":"Dr. K. Singh","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"CV&R","faculty":"Dr. A. Rao","hours_per_week":4,"type":"THEORY"}
+  ],
+
+  "DS-DS-A-4-1": [
+    {"subjectCode":"NP","faculty":"Mr. R. Kumar","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"FullStack","faculty":"Ms. P. Sharma","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"DS-LAB","faculty":"Mr. S. Verma","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ],
+
+  "DS-DS-B-4-1": [
+    {"subjectCode":"NP","faculty":"Mr. R. Kumar","hours_per_week":3,"type":"THEORY"},
+    {"subjectCode":"BCT","faculty":"Dr. K. Singh","hours_per_week":3,"type":"THEORY"}
+  ],
+
+  "DS-DS-C-4-1": [
+    {"subjectCode":"FullStack","faculty":"Ms. S. Patel","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"CV&R","faculty":"Dr. A. Rao","hours_per_week":4,"type":"THEORY"}
+  ],
+
+  "EEE-EEE-A-4-1": [
+    {"subjectCode":"EEE-TH","faculty":"Mr. P. Reddy","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"EEE-LAB","faculty":"Mr. M. Rao","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ],
+
+  "MECH-MECH-A-4-1": [
+    {"subjectCode":"MECH-TH","faculty":"Dr. N. Iqbal","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"MECH-LAB","faculty":"Mr. K. Das","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ],
+
+  "ECE-ECE-A-4-1": [
+    {"subjectCode":"CV&R","faculty":"Dr. A. Rao","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"ECE-LAB","faculty":"Mr. M. Rao","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ],
+
+  "CS-CS-A-4-1": [
+    {"subjectCode":"Cyber-TH","faculty":"Dr. S. Gupta","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"Cyber-LAB","faculty":"Ms. L. Iyer","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ],
+
+  "IOT-IOT-A-4-1": [
+    {"subjectCode":"IOT-TH","faculty":"Dr. R. Mehra","hours_per_week":4,"type":"THEORY"},
+    {"subjectCode":"IOT-LAB","faculty":"Mr. K. Das","hours_per_week":2,"type":"LAB","preferred_room_type":"LAB"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "CSE_subjects": [
+    {"code":"CV&R","name":"Computer Vision & Robotics","type":"THEORY","hours_per_week":4},
+    {"code":"FullStack","name":"Full Stack Web Development","type":"THEORY","hours_per_week":4},
+    {"code":"NP","name":"Network Programming","type":"THEORY","hours_per_week":3},
+    {"code":"BCT","name":"BlockChain Technology","type":"THEORY","hours_per_week":3},
+    {"code":"RTOS","name":"Real Time Operating Systems","type":"THEORY","hours_per_week":3},
+    {"code":"PS-I","name":"Project Stage - I","type":"PROJECT","hours_per_week":2},
+    {"code":"MINI","name":"Mini Project","type":"PROJECT","hours_per_week":1},
+    {"code":"IPR","name":"Intellectual Property Rights","type":"THEORY","hours_per_week":2}
+  ],
+  "AIML_subjects": [
+    {"code":"DIS","name":"Data Structures","type":"THEORY","hours_per_week":4},
+    {"code":"OOPJ","name":"Object Oriented Programming with Java","type":"THEORY","hours_per_week":4},
+    {"code":"DBMS","name":"Database Management Systems","type":"THEORY","hours_per_week":3},
+    {"code":"FOEM","name":"Foundation of Engineering Mathematics","type":"THEORY","hours_per_week":3},
+    {"code":"PS-I","name":"Project Stage - I","type":"PROJECT","hours_per_week":2},
+    {"code":"MINI","name":"Mini Project","type":"PROJECT","hours_per_week":1},
+    {"code":"IPR","name":"Intellectual Property Rights","type":"THEORY","hours_per_week":2}
+  ]
+}
+{
+  "DS_subjects": [
+    {"code":"NP","name":"Network Programming","type":"THEORY","hours_per_week":3},
+    {"code":"FullStack","name":"Full Stack Web Development","type":"THEORY","hours_per_week":4},
+    {"code":"BCT","name":"BlockChain Technology","type":"THEORY","hours_per_week":3},
+    {"code":"CV&R","name":"Computer Vision & Robotics","type":"THEORY","hours_per_week":4},
+    {"code":"PS-I","name":"Project Stage - I","type":"PROJECT","hours_per_week":2},
+    {"code":"MINI","name":"Mini Project","type":"PROJECT","hours_per_week":1},
+    {"code":"IPR","name":"Intellectual Property Rights","type":"THEORY","hours_per_week":2}
+  ]
+}
